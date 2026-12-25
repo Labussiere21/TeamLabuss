@@ -43,4 +43,32 @@
     <priority>0.4</priority>
   </url>
 
+  <url>
+    <loc>https://autoecolelabussiere.fr/auto-ecole-bligny-sur-ouche.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://autoecolelabussiere.fr/permis-boite-automatique-beaune.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://autoecolelabussiere.fr/conduite-accompagnee-beaune.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://autoecolelabussiere.fr/formation-125-beaune.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
