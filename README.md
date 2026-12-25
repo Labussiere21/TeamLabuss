@@ -11,8 +11,6 @@ Site officiel de l'Auto-École Labussière F. à Beaune & Bligny-sur-Ouche
 - **bsr.html** - Brevet Sécurité Routière (AM/BSR)
 - **documents.html** - Documents & Guides de Formation
 - **mentions-legales.html** - Mentions Légales
-- **permis-b-banque-officielle.html** - Quiz Permis B
-- **manoeuvres-examen.html** - 9 Manœuvres de l'Examen
 
 ## 📁 Fichiers Inclus
 
