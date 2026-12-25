@@ -416,7 +416,7 @@ function regenActus(html, data) {
       + triees.map(a => {
           const classe = a.epingle ? 'actu-card actu-card--epingle' : 'actu-card';
           const badge = a.epingle ? '<span class="actu-epingle">📌 À la une</span>' : '';
-          const img = a.photo ? `        <img src="${a.photo}" class="actu-img" alt="">\n` : '';
+          const img = a.photo ? `        <img src="${a.photo}" class="actu-img" alt="${esc(a.titre)}" loading="lazy">\n` : '';
           const meta = `        <div class="actu-meta"><span class="actu-date">${a.date}</span>${badge}</div>\n`;
           return `      <div class="${classe}">\n${img}${meta}        <h3>${a.titre}</h3>\n        <p>${a.texte}</p>\n        <span class="actu-lire">Lire la suite →</span>\n      </div>`;
         }).join('\n')
